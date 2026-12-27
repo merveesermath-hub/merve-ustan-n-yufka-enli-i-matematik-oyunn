@@ -1,0 +1,6 @@
+"use strict";
+/* 10 Başlangıç: kayıtlı ilerleme varsa başlık ekranında "Devam et" çıkar. */
+loadLang();
+loadFs();
+st.saved = loadGame();
+render();
